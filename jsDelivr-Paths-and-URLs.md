@@ -16,6 +16,8 @@ Most often they follow the following structure:
 Dynamic URLs describe all files served by jsDelivr that don't actually exist on the server.
 Some may be generated on-the-fly and some other are proxied from other locations. 
 
+All URLs using [version aliasing](https://github.com/jsdelivr/jsdelivr#version-aliasing) are dynamic. They follow the same structure as "static" URLs so its a bit harder to detect them. All version aliased URLs have an extra HTTP header called `X-Version` containing the exact version of the file that was loaded.
+
 ##### Dynamic paths
 
 * `/g/` A special parameter that enables users to combined multiple static projects and files into a single URL. All combined files must be "static" files, meaning that they need to physically exist on the server. [More info](https://github.com/jsdelivr/jsdelivr#load-multiple-files-with-single-http-request)
