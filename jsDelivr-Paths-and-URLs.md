@@ -22,6 +22,6 @@ All URLs using [version aliasing](https://github.com/jsdelivr/jsdelivr#version-a
 
 * `/g/` A special parameter that enables users to combined multiple static projects and files into a single URL. All combined files must be "static" files, meaning that they need to physically exist on the server. [More info](https://github.com/jsdelivr/jsdelivr#load-multiple-files-with-single-http-request)
 
-* `wp` is a proxied URL from the WordPress plugin repository. It was made to simplify the integration of jsDelivr into WP plugins and allow all WP devs to load their files much faster. There are limits to the type of files that are allowed to be loaded. jsDelivr also adds multiple HTTP headers like CORS, Timing-Allow-Origin and Vary.
+* `/wp/` is a proxied URL from the WordPress plugin repository. It was made to simplify the integration of jsDelivr into WP plugins and allow all WP devs to load their files much faster. There are limits to the type of files that are allowed to be loaded. jsDelivr also adds multiple HTTP headers like CORS, Timing-Allow-Origin and Vary.
 
-* `webjars` is a proxied URL for the open source project [Webjars](http://www.webjars.org/). [More info](http://www.webjars.org/documentation). All files and headers are proxied as is, nothing is changed or added. Point of contact @jamesward 
+* `/webjars/` is a proxied URL for the open source project [Webjars](http://www.webjars.org/). [More info](http://www.webjars.org/documentation). All files and headers are proxied as is, nothing is changed or added. Point of contact @jamesward 
