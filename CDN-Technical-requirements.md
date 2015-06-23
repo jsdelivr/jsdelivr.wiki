@@ -8,3 +8,5 @@ Sometimes some requirements can be ignored but in most cases we require the full
 * The CDN must obey origin's "Cache-control" headers and expire files accordingly
 * API to purge individual files
 * Must provide raw access logs that we can parse to support our analytics platform
+* Must fully cache files under 10MB.
+* Must fully cache all file types and extensions.
