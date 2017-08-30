@@ -19,8 +19,8 @@ The first step will be verifying my inability to operate jsDelivr.
 These people are my contacts that have access to service that jsDelivr is using. I know most of them really well and you should have no issues organizing with them to have a smooth power transition.
 
 ### CDNs:
-* MaxCDN: Justin Dofrman already has access due to his work
-* KeyCDN: Contact Jonas Krummenacher
+* Stackpath: Justin Dofrman and Chris Ueland will know what to do
+* Fastly: Contact support
 * CloudFlare: Terin Stock works for CloudFlare and is a friend of mine
 * Quantil: Contact Olaf Maltha
 
@@ -35,11 +35,9 @@ Note: Since jsDelivr is a multi-CDN you can safely remove a CDN that you cant ge
 ### Code and bots
 
 * Martin Kolarik and Graeme Yeates will help you with everything related to public jsDelivr code including our bots, websites and API
-* Graeme Yeates also has access to a private repo with un-published jsDelivr code powering the /g/ functionality
 * The search functionality is powered by Algolia. Martin Kolarik and Vincent Voyer can you help with that.
 
 ### Servers
 
-* The origin is not accessible to anyone. You will need to change the origin to a new server at each CDN. Clone the repo and deploy the /g/ code with help from Graeme Yeates
-* The nginx config used at the origin can also be acquired with help from Graeme Yeates
-* The websites, the bots and the API are all public and can be easily be deployed to new servers that the team has access to
+* The origin is not accessible to anyone. You will need to change the origin to a new server at each CDN. Martin has access to the code and can deploy the code to a new server.
+* The websites and the API are all public and can be easily deployed to new servers that the team has access to
