@@ -20,7 +20,7 @@ All URLs using [version aliasing](https://github.com/jsdelivr/jsdelivr#version-a
 
 ##### Dynamic paths
 
-* `/g/` A special parameter that enables users to combined multiple static projects and files into a single URL. All combined files must be "static" files, meaning that they need to physically exist on the server. [More info](https://github.com/jsdelivr/jsdelivr#load-multiple-files-with-single-http-request)
+* `/combine/` A special parameter that enables users to combined multiple static projects and files into a single URL. All combined files must be "static" files, meaning that they need to physically exist on the server. [More info](https://github.com/jsdelivr/jsdelivr#combine-multiple-files)
 
 * `/wp/` is a proxied URL from the WordPress plugin repository. It was made to simplify the integration of jsDelivr into WP plugins and allow all WP devs to load their files much faster. There are limits to the type of files that are allowed to be loaded. jsDelivr also adds multiple HTTP headers like CORS, Timing-Allow-Origin and Vary.
 
