@@ -1,6 +1,6 @@
 Someone asked me what happens if I get hit by a bus. 
 
-Since jsDelivr is a pretty big service used by millions of people (Almost [8 billion](http://www.jsdelivr.com/statistics) hits per month at this moment) I think its a good question.
+Since jsDelivr is a pretty big service used by millions of people (Almost [70 billion](http://www.jsdelivr.com) hits per month at this moment) I think its a good question.
 
 Except from me [@jimaek](https://github.com/jimaek), there is no single person with full access to every single service and server related to jsDelivr for security reasons.
 But different people have different levels of access and if combined can get access and continue to manage jsDelivr after my death.
