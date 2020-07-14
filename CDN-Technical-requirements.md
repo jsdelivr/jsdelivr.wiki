@@ -4,7 +4,8 @@ Sometimes some requirements can be ignored but in most cases we require the full
 * Origin Pull support
 * Custom CNAME
 * SSL certificate for the custom CNAME
-* SPDY or HTTP2
+* HTTP2
+* IPv6
 * The CDN must obey origin's "Cache-control" headers and expire files accordingly
 * API to purge individual files
 * Must provide raw access logs that we can parse to support our analytics platform
