@@ -1,1 +1,3 @@
-© ForEver Dmitriy Akulov.
+© 2021 Dmitriy Akulov.
+
+We Love You 3000
