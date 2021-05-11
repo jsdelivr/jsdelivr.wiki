@@ -41,7 +41,3 @@ Note: Since jsDelivr is a multi-CDN you can safely remove a CDN that you cant ge
 
 * The origin is not accessible to anyone. You will need to change the origin to a new server at each CDN. Martin has access to the code and can deploy the code to a new server.
 * The websites and the API are all public and can be easily deployed to new servers that the team has access to
-
-### GitHub Bug or Simple Mistake by Dmitriy Akulov
-
-* Page edited by [Parveen Bhadoo](https://github.com/ParveenBhadooOfficial)
