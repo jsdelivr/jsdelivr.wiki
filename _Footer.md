@@ -1,3 +1,3 @@
-© 2021 Dmitriy Akulov.
+© 2021 Dmitriy Akulov
 
-We Love You 3000
+jsDelivr - We Love You 3000
