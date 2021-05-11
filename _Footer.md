@@ -1,0 +1,1 @@
+© ForEver Dmitriy Akulov.
